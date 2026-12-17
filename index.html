@@ -108,6 +108,23 @@ a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
 select.fld option{background:#1A1A1A;color:#fff}
 button.cta{cursor:pointer;font-family:var(--sans)}
 </style>
+<style>
+/* hero responsivo (export) */
+html,body{overflow-x:hidden}
+#topo{width:auto!important;height:auto!important}
+#topo .hero-fig{width:100%!important;max-width:467px;height:auto!important;aspect-ratio:467/679;margin:0 auto}
+@media (max-width:820px){
+ #topo .nav{gap:0 18px!important;justify-content:center;width:100%}
+ #topo header{justify-content:center!important;padding:8px 12px!important}
+ #topo .hero-wrap{padding-top:28px!important;padding-bottom:48px!important}
+ #topo .hero-copy{padding-top:0!important;flex-basis:100%!important;gap:22px!important}
+ #topo .hero-col{flex:1 1 100%!important;max-width:380px!important;width:100%;margin:0 auto}
+ #topo .hero-col .chip{font-size:11px;padding:8px 11px}
+ #topo .hero-col .chip.c1{top:10px!important;right:4px!important}
+ #topo .hero-col .chip.c2{top:auto!important;bottom:22%!important;left:4px!important}
+ #topo .bigname{font-size:clamp(34px,10.5vw,52px)!important}
+}
+</style>
 </head>
 <body>
 
@@ -132,9 +149,9 @@ button.cta{cursor:pointer;font-family:var(--sans)}
     </header>
   </div>
 
-  <div class="wrap" style="padding-top:64px;padding-bottom:72px;display:flex;flex-direction:column">
+  <div class="wrap hero-wrap" style="padding-top:64px;padding-bottom:72px;display:flex;flex-direction:column">
     <div style="display:flex;flex-wrap:wrap;gap:48px clamp(24px,4vw,64px);align-items:flex-start">
-      <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:28px;padding-top:40px">
+      <div class="hero-copy" style="flex:1 1 480px;display:flex;flex-direction:column;gap:28px;padding-top:40px">
         <p class="spark">Empresário, Mentor e Palestrante</p>
         <h1 style="margin:0;font:500 clamp(40px,5.2vw,76px)/1.06 var(--sans);letter-spacing:-.03em;text-wrap:balance">Eu não comecei com dinheiro. <b style="font-weight:600;color:var(--y)">Comecei com criatividade.</b></h1>
         <p style="margin:0;font:300 clamp(17px,1.5vw,20px)/1.7 var(--sans);color:var(--soft);max-width:50ch">Da 25 de Março aos grandes palcos do empreendedorismo. Uma trajetória construída com trabalho, coragem e uma convicção: as maiores oportunidades estão nas pessoas.</p>
@@ -145,11 +162,11 @@ button.cta{cursor:pointer;font-family:var(--sans)}
         </div>
       </div>
 
-      <div style="flex:1 1 440px;max-width:600px;position:relative;z-index:2">
+      <div class="hero-col" style="flex:1 1 440px;max-width:600px;position:relative;z-index:2">
         
-        <span class="chip" style="top: 246.9px; right: 58px">Cerca de 27 anos de carreira</span>
-        <span class="chip" style="top:52%;left:14px">Fundador da SmartSolve</span>
-      <div style="position: relative; display: flex; align-items: flex-end; justify-content: center; width: 467px; height: 679px">
+        <span class="chip c1" style="top: 246.9px; right: 58px">Cerca de 27 anos de carreira</span>
+        <span class="chip c2" style="top:52%;left:14px">Fundador da SmartSolve</span>
+      <div style="position: relative; display: flex; align-items: flex-end; justify-content: center; width: 467px; height: 679px" class="hero-fig">
           <div aria-hidden="true" style="position:absolute;inset:-10% -30% -10% -30%;background:radial-gradient(closest-side at 50% 44%,rgba(244,205,38,.26),rgba(244,205,38,.07) 50%,transparent 100%)"></div>
           <div style="position:relative;width:100%;filter:drop-shadow(0 0 1px rgba(244,205,38,.5)) drop-shadow(0 0 36px rgba(244,205,38,.16))">
             <img src="assets/robson_hero3.png" alt="Robson Araújo sorrindo, de braços cruzados e jaqueta de couro preta" style="display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)">
