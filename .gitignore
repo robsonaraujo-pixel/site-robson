@@ -1,0 +1,17 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Certificados e chaves
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Dependências
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
